@@ -1,0 +1,11 @@
+sleep_hours,stress_level,work_life_balance,social_support,physical_activity,mood_score,condition
+6,8,3,2,1,7,Anxiety
+8,3,4,4,4,3,Normal
+5,9,2,1,1,8,Depression
+7,5,5,3,3,5,Normal
+4,10,1,1,0,9,Depression
+9,2,5,5,5,2,Normal
+6,7,3,3,2,6,Anxiety
+5,9,2,2,1,8,Depression
+7,4,4,4,4,4,Normal
+8,3,5,5,5,3,Normal

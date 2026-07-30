@@ -1,0 +1,11 @@
+sleep_hours,stress_level,work_life_balance,social_support,physical_activity,mood_score,condition
+6,8,3,3,1,8,Bipolar and Related Disorders
+7,9,2,2,1,9,Trauma- and Stressor-Related Disorders
+8,6,3,2,2,7,Obsessive-Compulsive and Related Disorders
+5,7,2,1,1,8,Eating Disorders
+6,8,2,1,1,8,Substance-Related and Addictive Disorders
+8,3,5,4,4,4,Normal
+9,2,5,5,5,3,Normal
+6,7,3,3,2,6,Bipolar and Related Disorders
+5,9,2,2,1,9,Trauma- and Stressor-Related Disorders
+8,4,4,4,4,5,Normal
